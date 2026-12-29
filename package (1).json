@@ -1,0 +1,4 @@
+{"name":"mechoria","version":"0.1.0","description":"MECHORIA alpha","author":"VOID INTERACTIVE","main":"main.js",
+"scripts":{"start":"electron .","build":"electron-builder --win portable --publish never"},
+"devDependencies":{"electron":"33.4.0","electron-builder":"25.1.8"},
+"build":{"appId":"com.voidinteractive.mechoria","productName":"Mechoria","files":["main.js","index.html","game.js","sprites.js","sheet.png"]}}
